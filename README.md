@@ -40,7 +40,7 @@ All screenshots use invented demo data.
 - **Calendar:** month and week views, client or personal events, notes, optional reminders.
 - **Documents:** TipTap rich-text editor with slash commands, tables and task lists, autosave, a light/dark page toggle and templates (blank, SOAP, DAP, BIRP, GIRP, PIRP).
 - **Export / import:** export to TXT, PDF (jsPDF) and DOCX (docx); import PDF (pdf.js) and DOCX (mammoth) files, which open read-only.
-- **Backups and sync:** optional backups to a local folder via the File System Access API (supported browsers only) and optional Google Drive sync (needs a Google OAuth client ID).
+- **Backups and sync:** optional backups to a local folder via the File System Access API (supported browsers only) and optional Google Drive sync (uses the `drive.appdata` scope, i.e. a hidden app folder).
 - **Search** across clients and documents, and a profile page with simple statistics.
 - **Themes:** Azure, Midnight and Onyx.
 - **Languages:** English, Russian, Spanish and French (react-i18next).
@@ -75,7 +75,7 @@ npm run dev       # development server
 npm run build     # type-check and production build into dist/
 npm run preview   # serve the production build
 ```
-Google Drive sync is optional and needs a Google OAuth client ID configured in `src/config/googleAuth.ts`.
+Google Drive sync is optional; the OAuth client ID is configured in `src/config/googleAuth.ts`.
 
 ## Notes
 Personal pet project, not affiliated with any clinic or vendor. Do not use it for real patient data without your own security review.

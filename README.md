@@ -4,6 +4,8 @@
 # SoulFlow
 **A local-first workspace for psychologists and psychiatrists: clients, sessions, calendar and documents, encrypted in the browser.**
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-open-111827?style=for-the-badge)](https://soulflow-six.vercel.app)
+
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)

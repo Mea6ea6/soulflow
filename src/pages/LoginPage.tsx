@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { SparkleIcon, LockIcon, EnvelopeSimpleIcon, KeyIcon } from '@phosphor-icons/react';
+import { LockIcon, EnvelopeSimpleIcon, KeyIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuthHook';
 import FloatingInput from '../components/FloatingInput';
@@ -173,7 +173,7 @@ export default function LoginPage() {
     >
       <div className="w-full max-w-sm">
         <div className="flex flex-col items-center text-center mb-10">
-          <SparkleIcon size={32} weight="fill" className="text-primary mb-3" />
+          <img src="/favicon.svg" alt="" width={40} height={40} className="mb-3" />
           <span className="text-3xl font-display font-semibold text-text-primary">{t('brand.soulFlow')}</span>
         </div>
 

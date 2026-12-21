@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import {
   HouseIcon, CalendarBlankIcon, UsersIcon, FolderOpenIcon, UserIcon, GearIcon,
-  SparkleIcon, CaretLineLeftIcon, CaretLineRightIcon, MagnifyingGlassIcon,
+  CaretLineLeftIcon, CaretLineRightIcon, MagnifyingGlassIcon,
 } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 import type { TabId, NavItem } from '../types';
@@ -79,7 +79,7 @@ export default function Sidebar({ activeTab, onTabChange, isCollapsed, onToggleC
         ${isMobileOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}`}
     >
       <div className={`flex items-center gap-2 px-2 mb-8 ${isCollapsed ? 'justify-center' : ''}`}>
-        <SparkleIcon size={22} weight="fill" className="text-primary shrink-0" />
+        <img src="/favicon.svg" alt="" width={24} height={24} className="shrink-0" />
         {!isCollapsed && (
           <span className="text-lg font-semibold text-text-primary font-display">
             {t('brand.soulFlow')}
